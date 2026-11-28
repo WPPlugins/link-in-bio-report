@@ -1,0 +1,242 @@
+/* Link in Bio Report: Settings → Link in Bio Report. */
+
+.lbr-header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 16px 0 8px;
+}
+
+.lbr-header img {
+	border-radius: 10px;
+}
+
+.lbr-wrap .lbr-header h1 {
+	padding: 0;
+	margin: 0;
+	line-height: 1.2;
+}
+
+.lbr-header p {
+	margin: 2px 0 0;
+	color: #646970;
+}
+
+.lbr-layout {
+	display: flex;
+	align-items: flex-start;
+	gap: 24px;
+}
+
+.lbr-main {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.lbr-sidebar {
+	flex: 0 0 280px;
+	margin-top: 20px;
+}
+
+.lbr-box {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px;
+	margin-bottom: 16px;
+}
+
+.lbr-box h2 {
+	font-size: 14px;
+	margin: 0 0 10px;
+}
+
+.lbr-about {
+	border-top: 4px solid #1aa38c;
+}
+
+.lbr-logo {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-size: 16px;
+	font-weight: 600;
+	color: #1d2327;
+	text-decoration: none;
+}
+
+.lbr-logo img {
+	border-radius: 8px;
+}
+
+.lbr-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-bottom: 0;
+}
+
+.lbr-plugins {
+	margin: 0;
+}
+
+.lbr-plugins li {
+	margin: 0 0 10px;
+}
+
+.lbr-plugins li:last-child {
+	margin-bottom: 0;
+}
+
+.lbr-plugins a {
+	font-weight: 600;
+}
+
+.lbr-plugins span {
+	display: block;
+	color: #646970;
+	font-size: 12px;
+}
+
+.lbr-starter .button {
+	margin-right: 8px;
+}
+
+.lbr-starter .description {
+	display: block;
+	margin-top: 4px;
+}
+
+@media screen and (max-width: 960px) {
+	.lbr-layout {
+		display: block;
+	}
+
+	.lbr-sidebar {
+		max-width: 520px;
+	}
+}
+
+.lbr-intro {
+	max-width: 720px;
+}
+
+.lbr-start {
+	border-left: 4px solid #2271b1;
+	margin-top: 16px;
+}
+
+.lbr-start.is-ready {
+	border-left-color: #1aa38c;
+}
+
+.lbr-start ol {
+	margin: 0 0 12px 20px;
+}
+
+.lbr-start li {
+	margin-bottom: 8px;
+}
+
+.lbr-start .lbr-start-button {
+	margin: 0 8px;
+	vertical-align: baseline;
+}
+
+.lbr-start .description {
+	display: block;
+	margin-top: 4px;
+}
+
+.lbr-warning {
+	background: #fcf9e8;
+	border-left: 4px solid #dba617;
+	padding: 8px 12px;
+}
+
+.lbr-bio label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+.lbr-bio input {
+	max-width: 100%;
+}
+
+.lbr-bio .button,
+.lbr-bio a {
+	margin-left: 6px;
+	vertical-align: middle;
+}
+
+.lbr-next {
+	color: #646970;
+	margin-bottom: 0;
+}
+
+.lbr-pages {
+	max-width: 560px;
+	margin-bottom: 8px;
+}
+
+.lbr-page-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	padding: 10px 12px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	margin-bottom: 8px;
+}
+
+.lbr-page-row.is-main {
+	border-color: #1aa38c;
+	box-shadow: inset 4px 0 0 #1aa38c;
+}
+
+.lbr-page-row.is-empty:not(.is-main) {
+	background: transparent;
+	border-style: dashed;
+}
+
+.lbr-page-label {
+	flex: 0 0 88px;
+	font-weight: 600;
+}
+
+.lbr-page-row.is-main .lbr-page-label {
+	color: #0d7563;
+}
+
+.lbr-page-row select {
+	flex: 1 1 200px;
+	max-width: 280px;
+}
+
+.lbr-page-links a + a {
+	margin-left: 8px;
+}
+
+.lbr-draft {
+	color: #996800;
+	margin-right: 8px;
+}
+
+/* Tracked links table. It sits inside a .form-table cell, so undo the form-table th/td styles. */
+.lbr-tracked { max-width: 760px; table-layout: auto; }
+.form-table .lbr-tracked th,
+.form-table .lbr-tracked td { width: auto; padding: 10px 12px; margin: 0; line-height: 1.4; vertical-align: top; font-size: 13px; }
+.form-table .lbr-tracked thead th { font-weight: 600; padding-top: 8px; padding-bottom: 8px; }
+.lbr-tracked small { display: block; margin-top: 2px; color: #646970; word-break: break-all; }
+.lbr-tracked code { display: inline-block; padding: 2px 6px; font-size: 12px; line-height: 1.5; word-break: break-all; }
+.lbr-tracked + .description { margin-top: 8px; max-width: 760px; }
+
+/* Advanced (Extra links), closed by default. Lines up with the row labels above. */
+.lbr-advanced { margin: 8px 0 0; padding: 0; }
+.lbr-advanced > summary { cursor: pointer; font-size: 14px; font-weight: 600; color: #1d2327; padding: 4px 0; }
+.lbr-advanced > summary:hover { color: #2271b1; }
+.lbr-advanced > .form-table { margin-top: 0; }
+.lbr-advanced + h2.title { margin-top: 24px; padding-top: 18px; border-top: 1px solid #dcdcde; max-width: 960px; }
